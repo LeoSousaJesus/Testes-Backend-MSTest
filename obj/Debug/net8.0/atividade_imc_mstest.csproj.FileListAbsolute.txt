@@ -109,3 +109,4 @@ c:\Users\Usuário\Desktop\Curso Full Stack SENAI\UC15- Testes de Back-End\Ativid
 c:\Users\Usuário\Desktop\Curso Full Stack SENAI\UC15- Testes de Back-End\Atividade5_mstest\atividade_imc_mstest\obj\Debug\net8.0\atividade_imc_mstest.pdb
 c:\Users\Usuário\Desktop\Curso Full Stack SENAI\UC15- Testes de Back-End\Atividade5_mstest\atividade_imc_mstest\obj\Debug\net8.0\atividade_imc_mstest.genruntimeconfig.cache
 c:\Users\Usuário\Desktop\Curso Full Stack SENAI\UC15- Testes de Back-End\Atividade5_mstest\atividade_imc_mstest\obj\Debug\net8.0\ref\atividade_imc_mstest.dll
+C:\Users\Usuário\Desktop\Curso Full Stack SENAI\UC15- Testes de Back-End\Atividade5_mstest\atividade_imc_mstest\obj\Debug\net8.0\atividade_imc_mstest.sourcelink.json

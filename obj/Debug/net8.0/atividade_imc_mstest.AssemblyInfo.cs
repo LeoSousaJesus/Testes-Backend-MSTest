@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("atividade_imc_mstest")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+3ae97c8926bd95253d1d36ed1193f997ab88f7da")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+4f187b39401b53ec39cb5f148956bfaa13f26f3b")]
 [assembly: System.Reflection.AssemblyProductAttribute("atividade_imc_mstest")]
 [assembly: System.Reflection.AssemblyTitleAttribute("atividade_imc_mstest")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
